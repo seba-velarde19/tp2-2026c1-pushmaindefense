@@ -12,7 +12,7 @@
 ## Docente y Corrector
 
 - Diego Essaya
-- 
+- Leonel Rolon
 
 ## Integrantes
 
